@@ -1,0 +1,7 @@
+first,second,field,unit,days,start,end,mean_difference,p025,p975
+svd,hosvd,ic,rank IC,61,2026-09-21,2026-12-22,0.0134,-0.0136,0.0400
+svd,hosvd,return,basis points/day,61,2026-09-22,2026-12-23,25.56,-10.06,55.06
+hosvd,full,ic,rank IC,61,2026-09-21,2026-12-22,0.0678,0.0291,0.1107
+hosvd,full,return,basis points/day,61,2026-09-22,2026-12-23,12.00,-15.05,31.83
+svd,pca,ic,rank IC,61,2026-09-21,2026-12-22,0.0477,-0.0149,0.1165
+svd,pca,return,basis points/day,61,2026-09-22,2026-12-23,36.11,-8.89,81.37

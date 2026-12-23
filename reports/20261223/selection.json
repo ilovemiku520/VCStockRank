@@ -1,0 +1,132 @@
+{
+  "train_end": "2026-04-02 00:00:00",
+  "val_start": "2026-04-13 00:00:00",
+  "val_end": "2026-09-11 00:00:00",
+  "first_signal": "2026-09-21 00:00:00",
+  "last_signal": "2026-12-23 00:00:00",
+  "rows": [
+    94468,
+    23554,
+    13950
+  ],
+  "features": [
+    "pct_chg",
+    "rv_20d",
+    "rsi_14",
+    "ret_5d",
+    "ret_20d",
+    "ret_10d",
+    "ret_excess_20d",
+    "price_position_20d",
+    "max_drawdown_20d",
+    "turnover_ma5",
+    "turnover_ratio",
+    "amihud",
+    "amihud_ma20",
+    "volume_ma5",
+    "volume_ma20",
+    "volume_ratio",
+    "money_flow",
+    "money_flow_ma5",
+    "rsi_28",
+    "macd",
+    "macd_signal",
+    "macd_hist",
+    "bb_position",
+    "atr_14",
+    "atr_ratio",
+    "kdj_k",
+    "kdj_d",
+    "kdj_j",
+    "trend_strength",
+    "seasonal_strength",
+    "residual_strength",
+    "trend_change",
+    "cycle_ratio",
+    "forecast_residual",
+    "rv_5d",
+    "rv_10d",
+    "rv_60d",
+    "vol_term_structure",
+    "vol_term_slope",
+    "vol_change_5d",
+    "vol_change_20d",
+    "vol_clustering",
+    "vol_asymmetry",
+    "var_95",
+    "cvar_95",
+    "hurst",
+    "skew_20d",
+    "kurt_20d",
+    "autocorr_1",
+    "autocorr_5",
+    "rolling_sharpe_20d"
+  ],
+  "pca": {
+    "method": "PCA (95% train variance) + SVD ridge + historical EWMA RMS",
+    "selected_alpha": 1,
+    "validation_trials": [
+      {
+        "alpha": 0.0001,
+        "validation_ic": 0.031724021137615695,
+        "validation_mse": 0.000982018393515817
+      },
+      {
+        "alpha": 0.001,
+        "validation_ic": 0.03173102848087008,
+        "validation_mse": 0.0009820148433052232
+      },
+      {
+        "alpha": 0.01,
+        "validation_ic": 0.03191180517841049,
+        "validation_mse": 0.0009819805056516888
+      },
+      {
+        "alpha": 0.1,
+        "validation_ic": 0.03419928988223254,
+        "validation_mse": 0.0009817241290641853
+      },
+      {
+        "alpha": 1,
+        "validation_ic": 0.04160630655551513,
+        "validation_mse": 0.0009811406609073392
+      }
+    ],
+    "selection": "Highest validation mean daily Spearman IC; MSE breaks ties.",
+    "input_features": 153,
+    "components": 60,
+    "explained_variance_ratio": 0.9503666435344372,
+    "retained_condition_number": 11.126251276478701,
+    "effective_degrees_of_freedom": 30.05609792515057,
+    "ewma_half_life": 10,
+    "refit_on_validation": false
+  },
+  "window": {
+    "alpha": 1,
+    "alpha_val_ic": [
+      -0.0033028849918798966,
+      -0.004979733653432445,
+      -0.005358944594548623,
+      -0.0037333144111838883,
+      0.0065474777683013
+    ],
+    "svd_rank": 1,
+    "svd_val_ic": [
+      0.03448454928871438,
+      0.02987388939829684,
+      0.017098304562102668,
+      0.0078172172122229
+    ],
+    "hosvd_ranks": [
+      3,
+      6,
+      2
+    ],
+    "hosvd_val_ic": [
+      0.028260475836291286,
+      0.04414014436347475,
+      0.009370344014741095,
+      0.006860598557972347
+    ]
+  }
+}

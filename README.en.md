@@ -68,6 +68,16 @@ Demos have fixed seeds and are explicitly synthetic. Uploaded CSVs require `date
 <a id="results"></a>
 ## Real results and their limits
 
+### 23 December 2026 · 225 stocks · 61 trading sessions
+
+[![Cumulative returns from September 22 to December 23 for four models and the gross equal-weight reference](reports/20261223/returns.svg)](reports/20261223/)
+
+[Latest analysis and daily data](reports/20261223/) · [Monthly returns](reports/20261223/monthly.svg) · [Rank IC and return intervals](reports/20261223/intervals.svg) · [Replay trading restrictions](docs/EXECUTION.md) · [Fit lag models](docs/lag_ridge.md)
+
+<details>
+<summary>Archived experiment reports</summary>
+
+
 ### Expanded study · 225 stocks · 1-day horizon
 
 A seeded random draw selected **227 stocks** from the 4,992-stock eligible frame. **225 stocks** supplied sufficient histories, totaling **160,526 rows**; `sz.001369` and `sh.603407` remained recorded as missing/insufficient rather than being replaced. GPU training completed 20 epochs, selecting epoch 16. Replay checked 24,750 predictions and 109 daily returns.
@@ -100,6 +110,8 @@ These are **exploratory results**: a legacy first-25 pool, one seed and an alrea
 [1-day deep](reports/shortline-20260919-1d/summary.json) · [3-day deep](reports/shortline-20260919-3d/summary.json) · [5-day deep](reports/shortline-20260919-5d/summary.json) · [1-day statistical](reports/statistical-shortline-20260919-1d/summary.json) · [3-day statistical](reports/statistical-shortline-20260919-3d/summary.json) · [5-day statistical](reports/statistical-shortline-20260919-5d/summary.json)
 
 The legacy protocol-v3 run returning −1.88% remains in [real-20260918](reports/real-20260918/summary.json). Protocol v4 changes risk labels to horizon-specific forward RMS daily returns, allowing a valid 1-day target. Comparing v3 with v4 does not isolate holding period alone.
+
+</details>
 
 </details>
 

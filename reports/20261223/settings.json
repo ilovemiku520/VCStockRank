@@ -1,0 +1,56 @@
+{
+  "validation_start": "2026-04-13",
+  "first_signal": "2026-09-21",
+  "last_signal": "2026-12-23",
+  "embargo": 5,
+  "window": 30,
+  "labels": [
+    1,
+    3,
+    5
+  ],
+  "alphas": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1
+  ],
+  "selection": "PCA ridge and full-window ridge select alpha by validation mean daily one-day Spearman IC. Reuse the full-window alpha in both compressed views, select each rank by validation IC only. No test labels used for eligibility or settings. No refit on validation.",
+  "matrix_ranks": [
+    1,
+    3,
+    8,
+    16
+  ],
+  "tucker_ranks": [
+    [
+      1,
+      2,
+      1
+    ],
+    [
+      3,
+      6,
+      2
+    ],
+    [
+      8,
+      16,
+      2
+    ],
+    [
+      16,
+      32,
+      3
+    ]
+  ],
+  "portfolio": {
+    "TOP_K": 10,
+    "HOLD_BUFFER": 20,
+    "MAX_WEIGHT": 0.1,
+    "RISK_AVERSION": 0.5,
+    "TRANSACTION_COST": 0.001,
+    "SLIPPAGE": 0.0005
+  }
+}

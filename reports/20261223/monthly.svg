@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 495" width="1080" height="495" role="img" aria-labelledby="t d">
+<title id="t">Monthly returns and risk</title><desc id="d">Net model returns by calendar month, with full-period drawdown and mean daily rank IC</desc>
+<rect width="100%" height="100%" fill="#fbfcfe"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="35.00" y="36.00" font-size="14" font-weight="700" text-anchor="start" fill="#007565">VCSTOCKRANK    /    A-SHARES</text>
+<text x="1045.00" y="36.00" font-size="14" font-weight="700" text-anchor="end" fill="#50677b">22 SEP – 23 DEC 2026</text>
+<text x="34.00" y="79.00" font-size="32" font-weight="700" text-anchor="start" fill="#132c42">Monthly returns and risk</text>
+<text x="35.00" y="109.00" font-size="17" font-weight="400" text-anchor="start" fill="#50677b">Net model returns by calendar month, with full-period drawdown and mean daily rank IC</text>
+<text x="281.00" y="154.00" font-size="16" font-weight="700" text-anchor="middle" fill="#50677b">Sep 22–30</text>
+<text x="417.00" y="154.00" font-size="16" font-weight="700" text-anchor="middle" fill="#50677b">October</text>
+<text x="553.00" y="154.00" font-size="16" font-weight="700" text-anchor="middle" fill="#50677b">November</text>
+<text x="689.00" y="154.00" font-size="16" font-weight="700" text-anchor="middle" fill="#50677b">Dec 1–23</text>
+<text x="825.00" y="154.00" font-size="16" font-weight="700" text-anchor="middle" fill="#50677b">Max DD</text>
+<text x="961.00" y="154.00" font-size="16" font-weight="700" text-anchor="middle" fill="#50677b">Rank IC</text>
+<circle cx="42.00" cy="190.00" r="5.5" fill="#007565" stroke="#fff" stroke-width="1.5"/>
+<text x="58.00" y="196.00" font-size="18" font-weight="700" text-anchor="start" fill="#132c42">Rank-one SVD</text>
+<rect x="216" y="166" width="130" height="47" rx="4" fill="#c85c34" fill-opacity="0.130"/>
+<text x="281.00" y="196.00" font-size="18" font-weight="700" text-anchor="middle" fill="#132c42">−4.31%</text>
+<rect x="352" y="166" width="130" height="47" rx="4" fill="#c85c34" fill-opacity="0.347"/>
+<text x="417.00" y="196.00" font-size="18" font-weight="700" text-anchor="middle" fill="#132c42">−15.97%</text>
+<rect x="488" y="166" width="130" height="47" rx="4" fill="#078979" fill-opacity="0.191"/>
+<text x="553.00" y="196.00" font-size="18" font-weight="700" text-anchor="middle" fill="#132c42">+7.59%</text>
+<rect x="624" y="166" width="130" height="47" rx="4" fill="#078979" fill-opacity="0.070"/>
+<text x="689.00" y="196.00" font-size="18" font-weight="700" text-anchor="middle" fill="#132c42">+1.09%</text>
+<text x="825.00" y="196.00" font-size="18" font-weight="400" text-anchor="middle" fill="#132c42">25.64%</text>
+<text x="961.00" y="196.00" font-size="18" font-weight="400" text-anchor="middle" fill="#132c42">0.0773</text>
+<circle cx="42.00" cy="243.00" r="5.5" fill="#2764b3" stroke="#fff" stroke-width="1.5"/>
+<text x="58.00" y="249.00" font-size="18" font-weight="700" text-anchor="start" fill="#132c42">HOSVD</text>
+<rect x="216" y="219" width="130" height="47" rx="4" fill="#c85c34" fill-opacity="0.123"/>
+<text x="281.00" y="249.00" font-size="18" font-weight="700" text-anchor="middle" fill="#132c42">−3.95%</text>
+<rect x="352" y="219" width="130" height="47" rx="4" fill="#c85c34" fill-opacity="0.461"/>
+<text x="417.00" y="249.00" font-size="18" font-weight="700" text-anchor="middle" fill="#132c42">−22.11%</text>
+<rect x="488" y="219" width="130" height="47" rx="4" fill="#078979" fill-opacity="0.163"/>
+<text x="553.00" y="249.00" font-size="18" font-weight="700" text-anchor="middle" fill="#132c42">+6.10%</text>
+<rect x="624" y="219" width="130" height="47" rx="4" fill="#c85c34" fill-opacity="0.202"/>
+<text x="689.00" y="249.00" font-size="18" font-weight="700" text-anchor="middle" fill="#132c42">−8.18%</text>
+<text x="825.00" y="249.00" font-size="18" font-weight="400" text-anchor="middle" fill="#132c42">36.72%</text>
+<text x="961.00" y="249.00" font-size="18" font-weight="400" text-anchor="middle" fill="#132c42">0.0639</text>
+<circle cx="42.00" cy="296.00" r="5.5" fill="#8653a4" stroke="#fff" stroke-width="1.5"/>
+<text x="58.00" y="302.00" font-size="18" font-weight="700" text-anchor="start" fill="#132c42">PCA ridge</text>
+<rect x="216" y="272" width="130" height="47" rx="4" fill="#c85c34" fill-opacity="0.156"/>
+<text x="281.00" y="302.00" font-size="18" font-weight="700" text-anchor="middle" fill="#132c42">−5.72%</text>
+<rect x="352" y="272" width="130" height="47" rx="4" fill="#c85c34" fill-opacity="0.556"/>
+<text x="417.00" y="302.00" font-size="18" font-weight="700" text-anchor="middle" fill="#132c42">−27.27%</text>
+<rect x="488" y="272" width="130" height="47" rx="4" fill="#078979" fill-opacity="0.214"/>
+<text x="553.00" y="302.00" font-size="18" font-weight="700" text-anchor="middle" fill="#132c42">+8.83%</text>
+<rect x="624" y="272" width="130" height="47" rx="4" fill="#c85c34" fill-opacity="0.217"/>
+<text x="689.00" y="302.00" font-size="18" font-weight="700" text-anchor="middle" fill="#132c42">−8.99%</text>
+<text x="825.00" y="302.00" font-size="18" font-weight="400" text-anchor="middle" fill="#132c42">41.65%</text>
+<text x="961.00" y="302.00" font-size="18" font-weight="400" text-anchor="middle" fill="#132c42">0.0296</text>
+<circle cx="42.00" cy="349.00" r="5.5" fill="#b54b25" stroke="#fff" stroke-width="1.5"/>
+<text x="58.00" y="355.00" font-size="18" font-weight="700" text-anchor="start" fill="#132c42">Full ridge</text>
+<rect x="216" y="325" width="130" height="47" rx="4" fill="#c85c34" fill-opacity="0.190"/>
+<text x="281.00" y="355.00" font-size="18" font-weight="700" text-anchor="middle" fill="#132c42">−7.53%</text>
+<rect x="352" y="325" width="130" height="47" rx="4" fill="#c85c34" fill-opacity="0.444"/>
+<text x="417.00" y="355.00" font-size="18" font-weight="700" text-anchor="middle" fill="#132c42">−21.23%</text>
+<rect x="488" y="325" width="130" height="47" rx="4" fill="#078979" fill-opacity="0.147"/>
+<text x="553.00" y="355.00" font-size="18" font-weight="700" text-anchor="middle" fill="#132c42">+5.20%</text>
+<rect x="624" y="325" width="130" height="47" rx="4" fill="#c85c34" fill-opacity="0.264"/>
+<text x="689.00" y="355.00" font-size="18" font-weight="700" text-anchor="middle" fill="#132c42">−11.53%</text>
+<text x="825.00" y="355.00" font-size="18" font-weight="400" text-anchor="middle" fill="#132c42">38.84%</text>
+<text x="961.00" y="355.00" font-size="18" font-weight="400" text-anchor="middle" fill="#132c42">−0.0039</text>
+<circle cx="42.00" cy="402.00" r="5.5" fill="#50677b" stroke="#fff" stroke-width="1.5"/>
+<text x="58.00" y="408.00" font-size="18" font-weight="700" text-anchor="start" fill="#132c42">Equal weight</text>
+<rect x="216" y="378" width="130" height="47" rx="4" fill="#c85c34" fill-opacity="0.092"/>
+<text x="281.00" y="408.00" font-size="18" font-weight="700" text-anchor="middle" fill="#132c42">−2.28%</text>
+<rect x="352" y="378" width="130" height="47" rx="4" fill="#c85c34" fill-opacity="0.298"/>
+<text x="417.00" y="408.00" font-size="18" font-weight="700" text-anchor="middle" fill="#132c42">−13.33%</text>
+<rect x="488" y="378" width="130" height="47" rx="4" fill="#078979" fill-opacity="0.081"/>
+<text x="553.00" y="408.00" font-size="18" font-weight="700" text-anchor="middle" fill="#132c42">+1.65%</text>
+<rect x="624" y="378" width="130" height="47" rx="4" fill="#c85c34" fill-opacity="0.096"/>
+<text x="689.00" y="408.00" font-size="18" font-weight="700" text-anchor="middle" fill="#132c42">−2.46%</text>
+<text x="825.00" y="408.00" font-size="18" font-weight="400" text-anchor="middle" fill="#132c42">23.16%</text>
+<text x="961.00" y="408.00" font-size="18" font-weight="400" text-anchor="middle" fill="#132c42">—</text>
+<line x1="35.00" y1="445.00" x2="1045.00" y2="445.00" stroke="#d5e0e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="35.00" y="475.00" font-size="15" font-weight="400" text-anchor="start" fill="#50677b">September and December are partial months. Drawdown is a positive loss magnitude. Equal weight is gross of costs.</text>
+</g></svg>

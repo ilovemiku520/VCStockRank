@@ -85,13 +85,16 @@ def run_baseline(source, name=None, turnover_control=False):
         dates = design.index.get_level_values('date')
         split = original['split']
         train = design.loc[dates <= pd.Timestamp(split['train_end'])].dropna(subset=['target'])
-        val = design.loc[(dates >= pd.Timestamp(split['validation_start'])) &
-                         (dates <= pd.Timestamp(split['validation_end']))].dropna(subset=['target'])
+        validation = design.loc[(dates >= pd.Timestamp(split['validation_start'])) &
+                                (dates <= pd.Timestamp(split['validation_end']))]
+        # Only supervised scoring requires a realized target. Keep all eligible names for trading.
+        val = validation.dropna(subset=['target'])
         test = design.loc[dates >= pd.Timestamp(split['test_start'])]
         model = PCARidge().fit(train, val, columns)
         portfolio_settings = {**LEGACY_PORTFOLIO, **original['settings'].get('PORTFOLIO_SETTINGS', {})}
         if turnover_control:
-            validation_predictions = pd.DataFrame({'score': model.predict(val), 'vol': val['risk']}, index=val.index)
+            validation_predictions = pd.DataFrame({'score': model.predict(validation), 'vol': validation['risk']},
+                                                  index=validation.index)
             trials = []
             for buffer in (0, 5, 10, 20):
                 trial = backtest_predictions(validation_predictions, prices, original['settings']['LABEL_HORIZON'],

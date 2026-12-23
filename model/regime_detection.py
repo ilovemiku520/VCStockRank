@@ -65,6 +65,7 @@ class MarketRegimeDetector(nn.Module):
             regime_features.append(weighted_feature)
 
         return {
+            'regime_logits': regime_logits,
             'regime_probs': regime_probs,
             'transition_matrix': transition_matrix,
             'regime_features': torch.stack(regime_features, dim=1),

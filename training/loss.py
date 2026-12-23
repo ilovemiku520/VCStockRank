@@ -162,7 +162,7 @@ class MultiTaskLoss(nn.Module):
         outputs : dict from model
             - 'rank_score': (batch, 1)
             - 'vol_pred': (batch, 1)
-            - 'regime_probs': (batch, n_regimes)
+            - 'regime_logits': (batch, n_regimes), or legacy 'regime_probs'
         targets : dict
             - 'rank_target': (batch,)
             - 'vol_target': (batch,)
@@ -188,11 +188,15 @@ class MultiTaskLoss(nn.Module):
             loss_dict['vol_loss'] = vol_loss.item()
             total_loss += self.vol_loss_weight * vol_loss
 
-        if 'regime_probs' in outputs and 'regime_target' in targets:
-            regime_loss = self.regime_loss(
-                outputs['regime_probs'],
-                targets['regime_target']
-            )
+        if targets.get('regime_target') is not None and (
+            'regime_logits' in outputs or 'regime_probs' in outputs
+        ):
+            if 'regime_logits' in outputs:
+                regime_loss = self.regime_loss(outputs['regime_logits'], targets['regime_target'])
+            else:
+                probs = outputs['regime_probs']
+                log_probs = probs.clamp_min(torch.finfo(probs.dtype).tiny).log()
+                regime_loss = F.nll_loss(log_probs, targets['regime_target'])
             loss_dict['regime_loss'] = regime_loss.item()
             total_loss += self.regime_loss_weight * regime_loss
 

@@ -68,6 +68,16 @@ python -m streamlit run app.py
 <a id="results"></a>
 ## 真实结果与研究边界
 
+### 23 December 2026 · 225 stocks · 61 trading sessions
+
+[![Cumulative returns from September 22 to December 23 for four models and the gross equal-weight reference](reports/20261223/returns.svg)](reports/20261223/)
+
+[Latest analysis and daily data](reports/20261223/) · [Monthly returns](reports/20261223/monthly.svg) · [Rank IC and return intervals](reports/20261223/intervals.svg) · [Replay trading restrictions](docs/EXECUTION.md) · [Fit lag models](docs/lag_ridge.md)
+
+<details>
+<summary>Archived experiment reports</summary>
+
+
 ### 扩样实验 · 225 只股票 · 1 日周期
 
 已按种子 42 从 4,992 只合格股票中随机抽取 **227 只**，其中 **225 只**取得足够行情，共 **160,526 条**记录。`sz.001369`、`sh.603407` 未取得足够长度的可用数据，保留缺失记录，不替换。GPU 完整训练 20 轮，最佳第 16 轮；重放核对 24,750 行预测与 109 日收益。
@@ -100,6 +110,8 @@ python -m streamlit run app.py
 [1 日深度模型](reports/shortline-20260919-1d/summary.json) · [3 日深度模型](reports/shortline-20260919-3d/summary.json) · [5 日深度模型](reports/shortline-20260919-5d/summary.json) · [1 日统计模型](reports/statistical-shortline-20260919-1d/summary.json) · [3 日统计模型](reports/statistical-shortline-20260919-3d/summary.json) · [5 日统计模型](reports/statistical-shortline-20260919-5d/summary.json)
 
 旧协议 v3 的 −1.88% 实验单独保留在 [real-20260918](reports/real-20260918/summary.json)。v4 将风险标签改为对应未来周期日收益的均方根，使 1 日目标有效；不能把 v3 与 v4 当成只有持有期不同的严格对照。
+
+</details>
 
 </details>
 

@@ -1,0 +1,8 @@
+{
+  "frozen_score_replay": "passed",
+  "masked_test_labels": "passed",
+  "equal_indices": "passed",
+  "full_basis_roundtrip": "passed",
+  "direct_core_contraction": "passed",
+  "daily_ic_crosscheck": "passed"
+}

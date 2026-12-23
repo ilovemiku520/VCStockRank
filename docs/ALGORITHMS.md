@@ -4,7 +4,7 @@
 
 ## 实现与适用范围 / Implementation and scope
 
-**深度模型 / Deep model**：VCformer-TPA 多任务横截面排序，保留原有时序卷积、注意力、排序及未来风险任务。输入为目标日之前 30 日的 51 维特征。VCformer 是项目模块名，当前注意力沿时间维运行，不声称复现其他论文的全部结构。
+**Deep model**. The 51 features cover 30 sessions before the signal. After decomposition, SpectralAttention uses the magnitudes of a real FFT along the session axis. In this configuration the transformer and TPA receive 16 frequency bins. The convolution therefore operates along frequency. VCformer is the local module name. See [the model implementation](../model/multitask.py) for the regime diagnostics.
 
 **统计模型 / Statistical model**：`research/statistical.py` 把同一历史窗口的末值、均值、标准差组合为 153 维输入，再做训练集标准化、PCA 和岭回归。它是另一条可审计的建模路线，不能仅凭名称或复杂程度宣称优于深度模型。Both methods use features strictly before the signal date. The statistical model summarizes the same history, so this is a full algorithm comparison rather than an isolated architecture ablation.
 

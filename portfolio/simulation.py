@@ -7,12 +7,48 @@
 import numpy as np
 import pandas as pd
 
+def guarded_panel(panel, minimum_prior=180):
+    """Build optional decision and execution flags from a complete raw daily panel.
+
+    Input uses a unique (date, stock) index and includes close, volume and
+    BaoStock tradestatus. Availability is measured strictly before the signal.
+    Halt/volume flags are execution checks only, never score features.
+    """
+    if isinstance(minimum_prior, bool) or not isinstance(minimum_prior, (int, np.integer)) or minimum_prior < 0:
+        raise ValueError('minimum_prior must be a nonnegative integer')
+    if panel.index.names != ['date', 'stock'] or panel.index.has_duplicates:
+        raise ValueError('A unique date, stock index is required.')
+    out = panel[['close', 'volume', 'tradestatus']].sort_index().copy()
+    out['close'] = pd.to_numeric(out['close'], errors='coerce')
+    valid = (np.isfinite(out.close) & out.close.gt(0)).fillna(False).astype(int)
+    prior = valid.groupby(level='stock').cumsum() - valid
+    out['eligible'] = prior.ge(minimum_prior)
+    vol = pd.to_numeric(out.volume, errors='coerce')
+    trading = pd.to_numeric(out.tradestatus, errors='coerce').eq(1)
+    out['executable'] = (trading & np.isfinite(vol) & vol.gt(0) & valid.eq(1)).fillna(False)
+    return out[['close', 'eligible', 'executable']]
+
+
 def simulate(config, optimizer, predictions, price_data):
     from portfolio.backtest import BacktestResult
     if not predictions or price_data.empty:
         raise ValueError('Prices and predictions must not be empty.')
     prices = price_data['close'].unstack('stock').sort_index()
     prices.index = pd.to_datetime(prices.index).normalize()
+    policy = getattr(config, 'HALT_POLICY', 'basket')
+    if policy not in ('basket', 'freeze'):
+        raise ValueError('HALT_POLICY must be basket or freeze.')
+    if policy == 'freeze' and 'executable' not in price_data:
+        raise ValueError('Frozen positions require an executable mask.')
+    flags = {}
+    for field in ('eligible', 'executable'):
+        if field in price_data:
+            if not pd.api.types.is_bool_dtype(price_data[field]):
+                raise ValueError(f'{field} must be boolean.')
+            matrix = price_data[field].unstack('stock')
+            matrix.index = pd.to_datetime(matrix.index).normalize()
+            flags[field] = matrix.reindex_like(prices).eq(True).fillna(False)
+    blocked = []
     signals = {pd.Timestamp(date).normalize(): values for date, values in predictions.items()}
     dates = prices.index[(prices.index >= min(signals)) & (prices.index <= max(signals))]
     if len(dates) < 2:
@@ -38,8 +74,10 @@ def simulate(config, optimizer, predictions, price_data):
             continue
         if last_rebalance is not None and index - last_rebalance < config.REBALANCE_FREQ:
             continue
+        eligible = set(flags['eligible'].columns[flags['eligible'].loc[date]]) if 'eligible' in flags else None
         candidates = [(stock, info) for stock, info in signals[date].items()
-                      if stock in prices.columns and np.isfinite(prices.loc[date, stock])
+                      if (eligible is None or stock in eligible) and stock in prices.columns
+                      and np.isfinite(prices.loc[date, stock])
                       and prices.loc[date, stock] > 0 and np.isfinite(info['score'])
                       and np.isfinite(info['vol']) and info['vol'] > 0]
         if not candidates:
@@ -58,6 +96,25 @@ def simulate(config, optimizer, predictions, price_data):
         target = pd.Series(0.0, index=prices.columns)
         for (stock, _), weight in zip(selected, allocated):
             target[stock] = weight
+        if 'executable' in flags:
+            # Check fills after ranking. A halted asset may still be valued.
+            changed = target.ne(weights)
+            denied = prices.columns[changed & ~flags['executable'].loc[date]]
+            if len(denied):
+                blocked.append({'date': date, 'stocks': tuple(denied)})
+                if policy == 'basket':
+                    last_rebalance = index
+                    continue
+                # Retain all blocked weights including zero. Reduce liquid
+                # targets only if needed to avoid borrowing. Leave spare cash.
+                liquid = flags['executable'].loc[date]
+                target.loc[~liquid] = weights.loc[~liquid]
+                available = max(0.0, 1.0 - float(target.loc[~liquid].sum()))
+                requested = float(target.loc[liquid].sum())
+                if requested > available:
+                    target.loc[liquid] *= available / requested
+                if target.sum() > 1 + 1e-10 or (target < 0).any():
+                    raise ValueError('Infeasible frozen portfolio.')
         turnover = float((target - weights).abs().sum())
         pending_cost = turnover * (config.TRANSACTION_COST + config.SLIPPAGE)
         if not 0 <= pending_cost < 1:
@@ -69,4 +126,5 @@ def simulate(config, optimizer, predictions, price_data):
         last_rebalance = index
     result = BacktestResult(pd.Series(returns, dtype=float), positions, positions)
     result.trades = trades
+    result.blocked_rebalances = blocked
     return result

@@ -69,7 +69,9 @@ class MultiTaskVCformerTPA(nn.Module):
             nn.Softplus()
         )
 
-        self.regime_head = nn.Linear(config.HIDDEN_DIM, 3)
+        # Keep v4 state-dict keys and initialization order for strict checkpoint loading.
+        # The historical output-only head did not control the adaptive weights.
+        self.regime_head = nn.Linear(config.HIDDEN_DIM, 3).requires_grad_(False)
 
     def forward(self, x, return_attention=False):
         """Transform input tensors and return the module outputs."""
@@ -96,13 +98,12 @@ class MultiTaskVCformerTPA(nn.Module):
 
         rank_score = self.rank_head(x_tpa)
         vol_pred = self.vol_head(x_tpa)
-        regime_logits = self.regime_head(x_tpa)
-        regime_probs = F.softmax(regime_logits, dim=-1)
 
         result = {
             'rank_score': rank_score,
             'vol_pred': vol_pred,
-            'regime_probs': regime_probs,
+            'regime_logits': regime_results['regime_logits'],
+            'regime_probs': regime_results['regime_probs'],
             'regime_labels': regime_results['regime_labels'],
             'attention_weights': attention_weights,
             'tpa_weights': tpa_weights,
@@ -136,7 +137,7 @@ class MultiTaskVCformerTPA(nn.Module):
         loss_regime = 0
         if regime_target is not None:
             loss_regime = F.cross_entropy(
-                outputs['regime_probs'],
+                outputs['regime_logits'],
                 regime_target
             )
 
