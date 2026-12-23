@@ -64,4 +64,4 @@ if __name__ == '__main__':
     else:
         folder = ROOT / 'reports' / '20261223'
         runpy.run_path(str(folder / 'render.py'), run_name='__main__')
-        print(f'Regenerated cumulative returns and three figures in {folder}')
+        print(f'Regenerated cumulative returns, ranking analysis and figures in {folder}')

@@ -28,6 +28,15 @@ def test_report_rebuild_tolerates_crlf_and_preserves_inputs(study):
     ('cumulative_pct.csv', '-1.28', '-0.28', 'cumulative return'),
     ('intervals.csv', '0.0678', '0.1178', 'Invalid interval'),
     ('monthly.svg', 'Monthly returns', 'Wrong period', 'Stale monthly.svg'),
+    ('rank_buckets.csv', '2026-09-21', '2026-09-22', 'misaligned'),
+    ('rank_buckets.csv', '-0.00347563', '-0.00357563', 'rank groups'),
+    ('gross_returns.csv', '-0.01134148', '-0.01234148', 'cost replay mismatch'),
+    ('utility.csv', '29.72', '29.73', 'Stale utility.csv'),
+    ('screening.svg', 'Group 2', 'Group 1', 'Stale screening.svg'),
+    ('screening-zh.svg', '基点', '百分点', 'Stale screening-zh.svg'),
+    ('relative.svg', 'October', 'February', 'Stale relative.svg'),
+    ('screen_net.csv', '0.00388673', '0.00378673', 'screen cost mismatch'),
+    ('exclusion.svg', '180 kept', '200 kept', 'Stale exclusion.svg'),
 ])
 def test_report_rejects_drift(study, filename, old, new, reason):
     path = study / filename

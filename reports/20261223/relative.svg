@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 483" width="1080" height="483" role="img" aria-labelledby="t d">
+<title id="t">When did stock selection help?</title><desc id="d">Net model return minus gross equal weight · percentage points · positive means ahead of the pool</desc>
+<rect width="100%" height="100%" fill="#fbfcfe"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="35.00" y="36.00" font-size="14" font-weight="700" text-anchor="start" fill="#007565">VCSTOCKRANK    /    A-SHARES</text>
+<text x="1045.00" y="36.00" font-size="14" font-weight="700" text-anchor="end" fill="#50677b">22 SEP – 23 DEC 2026</text>
+<text x="34.00" y="79.00" font-size="32" font-weight="700" text-anchor="start" fill="#132c42">When did stock selection help?</text>
+<text x="35.00" y="109.00" font-size="17" font-weight="400" text-anchor="start" fill="#50677b">Net model return minus gross equal weight · percentage points · positive means ahead of the pool</text>
+<text x="295.00" y="164.00" font-size="16" font-weight="700" text-anchor="middle" fill="#132c42">Sep 22–30</text>
+<text x="456.00" y="164.00" font-size="16" font-weight="700" text-anchor="middle" fill="#132c42">October</text>
+<text x="617.00" y="164.00" font-size="16" font-weight="700" text-anchor="middle" fill="#132c42">November</text>
+<text x="778.00" y="164.00" font-size="16" font-weight="700" text-anchor="middle" fill="#132c42">Dec 1–23</text>
+<text x="939.00" y="164.00" font-size="16" font-weight="700" text-anchor="middle" fill="#132c42">Full period</text>
+<text x="35.00" y="214.00" font-size="18" font-weight="700" text-anchor="start" fill="#132c42">Rank-one SVD</text>
+<rect x="222.00" y="182.00" width="146.00" height="51.00" rx="4" fill="#f9e9e2"/>
+<text x="295.00" y="214.00" font-size="19" font-weight="700" text-anchor="middle" fill="#b54b25">−2.03</text>
+<rect x="383.00" y="182.00" width="146.00" height="51.00" rx="4" fill="#f9e9e2"/>
+<text x="456.00" y="214.00" font-size="19" font-weight="700" text-anchor="middle" fill="#b54b25">−2.64</text>
+<rect x="544.00" y="182.00" width="146.00" height="51.00" rx="4" fill="#dcf1eb"/>
+<text x="617.00" y="214.00" font-size="19" font-weight="700" text-anchor="middle" fill="#007565">+5.94</text>
+<rect x="705.00" y="182.00" width="146.00" height="51.00" rx="4" fill="#dcf1eb"/>
+<text x="778.00" y="214.00" font-size="19" font-weight="700" text-anchor="middle" fill="#007565">+3.54</text>
+<rect x="866.00" y="182.00" width="146.00" height="51.00" rx="4" fill="#007565"/>
+<text x="939.00" y="214.00" font-size="19" font-weight="700" text-anchor="middle" fill="#ffffff">+3.48</text>
+<text x="35.00" y="276.00" font-size="18" font-weight="700" text-anchor="start" fill="#132c42">HOSVD</text>
+<rect x="222.00" y="244.00" width="146.00" height="51.00" rx="4" fill="#f9e9e2"/>
+<text x="295.00" y="276.00" font-size="19" font-weight="700" text-anchor="middle" fill="#b54b25">−1.67</text>
+<rect x="383.00" y="244.00" width="146.00" height="51.00" rx="4" fill="#f9e9e2"/>
+<text x="456.00" y="276.00" font-size="19" font-weight="700" text-anchor="middle" fill="#b54b25">−8.78</text>
+<rect x="544.00" y="244.00" width="146.00" height="51.00" rx="4" fill="#dcf1eb"/>
+<text x="617.00" y="276.00" font-size="19" font-weight="700" text-anchor="middle" fill="#007565">+4.46</text>
+<rect x="705.00" y="244.00" width="146.00" height="51.00" rx="4" fill="#f9e9e2"/>
+<text x="778.00" y="276.00" font-size="19" font-weight="700" text-anchor="middle" fill="#b54b25">−5.73</text>
+<rect x="866.00" y="244.00" width="146.00" height="51.00" rx="4" fill="#b54b25"/>
+<text x="939.00" y="276.00" font-size="19" font-weight="700" text-anchor="middle" fill="#ffffff">−11.09</text>
+<text x="35.00" y="338.00" font-size="18" font-weight="700" text-anchor="start" fill="#132c42">PCA ridge</text>
+<rect x="222.00" y="306.00" width="146.00" height="51.00" rx="4" fill="#f9e9e2"/>
+<text x="295.00" y="338.00" font-size="19" font-weight="700" text-anchor="middle" fill="#b54b25">−3.44</text>
+<rect x="383.00" y="306.00" width="146.00" height="51.00" rx="4" fill="#f9e9e2"/>
+<text x="456.00" y="338.00" font-size="19" font-weight="700" text-anchor="middle" fill="#b54b25">−13.94</text>
+<rect x="544.00" y="306.00" width="146.00" height="51.00" rx="4" fill="#dcf1eb"/>
+<text x="617.00" y="338.00" font-size="19" font-weight="700" text-anchor="middle" fill="#007565">+7.18</text>
+<rect x="705.00" y="306.00" width="146.00" height="51.00" rx="4" fill="#f9e9e2"/>
+<text x="778.00" y="338.00" font-size="19" font-weight="700" text-anchor="middle" fill="#b54b25">−6.54</text>
+<rect x="866.00" y="306.00" width="146.00" height="51.00" rx="4" fill="#b54b25"/>
+<text x="939.00" y="338.00" font-size="19" font-weight="700" text-anchor="middle" fill="#ffffff">−16.06</text>
+<text x="35.00" y="400.00" font-size="18" font-weight="700" text-anchor="start" fill="#132c42">Full ridge</text>
+<rect x="222.00" y="368.00" width="146.00" height="51.00" rx="4" fill="#f9e9e2"/>
+<text x="295.00" y="400.00" font-size="19" font-weight="700" text-anchor="middle" fill="#b54b25">−5.25</text>
+<rect x="383.00" y="368.00" width="146.00" height="51.00" rx="4" fill="#f9e9e2"/>
+<text x="456.00" y="400.00" font-size="19" font-weight="700" text-anchor="middle" fill="#b54b25">−7.90</text>
+<rect x="544.00" y="368.00" width="146.00" height="51.00" rx="4" fill="#dcf1eb"/>
+<text x="617.00" y="400.00" font-size="19" font-weight="700" text-anchor="middle" fill="#007565">+3.55</text>
+<rect x="705.00" y="368.00" width="146.00" height="51.00" rx="4" fill="#f9e9e2"/>
+<text x="778.00" y="400.00" font-size="19" font-weight="700" text-anchor="middle" fill="#b54b25">−9.08</text>
+<rect x="866.00" y="368.00" width="146.00" height="51.00" rx="4" fill="#b54b25"/>
+<text x="939.00" y="400.00" font-size="19" font-weight="700" text-anchor="middle" fill="#ffffff">−16.19</text>
+<line x1="35.00" y1="433.00" x2="1045.00" y2="433.00" stroke="#d5e0e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="35.00" y="463.00" font-size="15" font-weight="400" text-anchor="start" fill="#50677b">The full period compounds daily returns before subtraction. Monthly gaps do not add to the full-period gap.</text>
+</g></svg>

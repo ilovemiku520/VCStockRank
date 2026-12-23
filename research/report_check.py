@@ -122,10 +122,14 @@ def check_report(root=REPORT):
     with tempfile.TemporaryDirectory() as tmp:
         # Omit generated files so a missing render step cannot pass by reusing an old chart.
         work = shutil.copytree(root, Path(tmp) / 'report',
-                               ignore=shutil.ignore_patterns('*.svg', 'cumulative_pct.csv', 'render.py'))
+                               ignore=shutil.ignore_patterns('*.svg', 'cumulative_pct.csv', 'utility.csv', 'render.py'))
         shutil.copyfile(REPORT / 'render.py', work / 'render.py')
-        subprocess.run([sys.executable, '-I', '-B', 'render.py'], cwd=work, check=True)
-        for name in ('cumulative_pct.csv', 'returns.svg', 'monthly.svg', 'intervals.svg'):
+        built = subprocess.run([sys.executable, '-I', '-B', 'render.py'], cwd=work,
+                               capture_output=True, text=True, errors='replace')
+        if built.returncode:
+            raise ValueError('Render failed. ' + built.stderr.strip().splitlines()[-1])
+        for name in ('cumulative_pct.csv', 'utility.csv', 'returns.svg', 'monthly.svg', 'intervals.svg',
+                     'screening.svg', 'screening-zh.svg', 'relative.svg', 'exclusion.svg', 'exclusion-zh.svg'):
             _check((work / name).read_text(encoding='utf-8') == (root / name).read_text(encoding='utf-8'),
                    f'Stale {name}. Run python reports/20261223/render.py to regenerate.')
 
@@ -135,4 +139,4 @@ if __name__ == '__main__':
         check_report()
     except (ValueError, KeyError, OSError, subprocess.CalledProcessError) as exc:
         raise SystemExit(f'Report check failed: {exc}') from exc
-    print('Verified 20261223 report: 61 daily returns, four models, gross reference and three charts.')
+    print('Verified 20261223 report: 61 daily returns, four models, rank groups, costs and figures.')

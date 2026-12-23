@@ -9,13 +9,27 @@ An A-share ranking workbench for tracing model scores through portfolio selectio
 > [All rights reserved](LICENSE). Prior written permission is required to use the project’s protected original material.
 
 <a id="results"></a>
-## 225 stocks over 61 trading sessions
+## Can the ranking help narrow a watchlist?
 
-**22 September – 23 December 2026** · One-session forecasts · Ten target holdings · Simulated close-to-close returns
+**22 September – 23 December 2026** · 225 A-shares · 61 sessions · Simulated close-to-close returns
 
-[![Four cumulative return paths after costs and a gross equal-weight reference](reports/20261223/returns.svg)](reports/20261223/)
+Each day, drop the 45 lowest scores and equally weight the other 180. Would that have helped compared with holding all 225? Both portfolios rebalance daily and pay identical fee and slippage rates.
 
-**Rank-one SVD lost the least among the four models.** Its net return was −12.55%, and its drawdown reached 25.64%. The gross equal-weight reference lost 16.02% with a 23.16% drawdown. The four strategies include transaction costs and slippage. The reference excludes both.
+[![SVD screening lost 13.99% versus 16.30% for all 225. After costs, three screens helped and one hurt.](reports/20261223/exclusion.svg)](reports/20261223/)
+
+**The SVD screen reduced the loss by 2.32 percentage points.** It beat the full pool on 34 of 61 days. The full-window ridge screen made the loss 0.58 points larger. We tried this screen after inspecting the results, so its value on fresh dates remains an open question. All gaps use unrounded returns.
+
+### What did the scores separate?
+
+For rank-one SVD, the bottom 45 had the weakest average next-day return. The second group did best. That pattern gives a reason to investigate exclusions. It offers little reason to assume the very highest scores will win.
+
+[![Five next-day return groups and the effect of costs on a separate ten-stock portfolio](reports/20261223/screening.svg)](reports/20261223/#what-the-scores-separated)
+
+### What happened with ten holdings?
+
+The separate **ten-stock** simulation keeps qualifying incumbents. SVD lost **12.55%** after costs. It finished **3.48 points** ahead of the **gross** equal-weight reference (−16.02%), but its maximum drawdown reached 25.64% against 23.16% for that reference. September and October both went against SVD.
+
+[![Ten-stock portfolios versus the gross reference by month and over the full window](reports/20261223/relative.svg)](reports/20261223/#where-the-losses-occurred)
 
 | Model and daily data | Net return | Max drawdown | Mean rank IC |
 |:--|--:|--:|--:|
@@ -24,9 +38,9 @@ An A-share ranking workbench for tracing model scores through portfolio selectio
 | [PCA ridge](reports/20261223/pca/) | −32.08% | 41.65% | 0.0296 |
 | [Full-window ridge](reports/20261223/full/) | −32.21% | 38.84% | −0.0039 |
 
-[Read the analysis](reports/20261223/) · [Monthly returns](reports/20261223/monthly.svg) · [Paired intervals](reports/20261223/intervals.svg) · [Downloadable metrics](reports/20261223/metrics.csv)
+[Analysis](reports/20261223/) · [Cumulative returns](reports/20261223/returns.svg) · [Monthly returns](reports/20261223/monthly.svg) · [Paired intervals](reports/20261223/intervals.svg) · [Screening data](reports/20261223/utility.csv) · [Portfolio metrics](reports/20261223/metrics.csv)
 
-Rank IC measures how closely each day’s ordering aligned with the next session’s realized ranking. HOSVD improved this measure relative to full-window ridge. All three paired intervals for daily net-return differences included zero. One retrospective period on a fixed roster leaves future performance uncertain.
+Rank IC measures how closely each day’s ordering aligned with the next session’s realized ranking. All three paired intervals for daily net-return differences between ten-stock strategies included zero. They do not measure uncertainty for the 180-stock screen.
 
 <a id="quick-start"></a>
 ## Explore the study locally
@@ -59,7 +73,7 @@ Run the verifier from the repository root with the Python standard library.
 python -m research.report_check
 ```
 
-The check validates dates, model selections, daily series, rounded metrics and paired estimates. It rebuilds all three charts in a temporary directory. It does not retrain the models or resample the bootstrap paths.
+The check validates dates, model selections, daily series, rounded metrics and paired estimates. It checks the screen against the rank groups and trading costs, then rebuilds the figures and tables in a temporary directory. It does not retrain the models or resample the bootstrap paths.
 
 <a id="methods"></a>
 ## Work with the code

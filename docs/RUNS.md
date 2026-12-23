@@ -8,7 +8,7 @@ Run commands from the repository root with Python 3.11 or 3.12. Use a fresh outp
 
 The [study directory](../reports/20261223/) contains daily records, settings and validation choices. Training ended on 2 April 2026. Validation covered 13 April through 11 September. Signals began on 21 September, and the daily returns cover 22 September through 23 December.
 
-The first command checks the recorded results and rebuilds the figures in a temporary directory. The second rewrites the three figures and cumulative return CSV in the report directory. Both use the Python standard library.
+The first command checks the recorded results and rebuilds the figures in a temporary directory. The second updates the figures, cumulative returns and ranking analysis in the report directory. Both use the Python standard library.
 
 ```bash
 python -m research.report_check

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 556" width="1080" height="556" role="img" aria-labelledby="t d">
+<title id="t">每天剔除评分最低的 45 只股票，结果如何？</title><desc id="d">保留 180 只与全部 225 只对照   /   每日等权调仓   /   两边均扣除交易费和滑点</desc>
+<rect width="100%" height="100%" fill="#fbfcfe"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="35.00" y="36.00" font-size="14" font-weight="700" text-anchor="start" fill="#007565">VCSTOCKRANK    /    A-SHARES</text>
+<text x="1045.00" y="36.00" font-size="14" font-weight="700" text-anchor="end" fill="#50677b">22 SEP – 23 DEC 2026</text>
+<text x="34.00" y="79.00" font-size="32" font-weight="700" text-anchor="start" fill="#132c42">每天剔除评分最低的 45 只股票，结果如何？</text>
+<text x="35.00" y="109.00" font-size="17" font-weight="400" text-anchor="start" fill="#50677b">保留 180 只与全部 225 只对照   /   每日等权调仓   /   两边均扣除交易费和滑点</text>
+<line x1="35.00" y1="133.00" x2="1045.00" y2="133.00" stroke="#d5e0e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="555.00" y1="155.00" x2="555.00" y2="418.00" stroke="#d5e0e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="35.00" y="173.00" font-size="21" font-weight="700" text-anchor="start" fill="#132c42">秩一 SVD · 累计净收益</text>
+<text x="583.00" y="173.00" font-size="21" font-weight="700" text-anchor="start" fill="#132c42">相对全部 225 只的净收益差 · 百分点</text>
+<line x1="85.00" y1="213.00" x2="523.00" y2="213.00" stroke="#8699ac" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="218.00" font-size="15" font-weight="400" text-anchor="end" fill="#50677b">0%</text>
+<line x1="85.00" y1="279.50" x2="523.00" y2="279.50" stroke="#d5e0e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="284.50" font-size="15" font-weight="400" text-anchor="end" fill="#50677b">−10%</text>
+<line x1="85.00" y1="346.00" x2="523.00" y2="346.00" stroke="#d5e0e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="351.00" font-size="15" font-weight="400" text-anchor="end" fill="#50677b">−20%</text>
+<polyline points="85,213.00 92.18,209.89 99.36,212.89 106.54,221.23 113.72,235.25 120.90,228.11 128.08,229.25 135.26,235.24 142.44,230.69 149.62,241.80 156.80,237.47 163.98,248.61 171.16,265.99 178.34,262.68 185.52,264.93 192.70,257.67 199.89,259.18 207.07,279.65 214.25,268.75 221.43,274.65 228.61,291.47 235.79,278.92 242.97,296.30 250.15,316.00 257.33,301.24 264.51,308.48 271.69,293.36 278.87,278.29 286.05,289.16 293.23,287.48 300.41,275.10 307.59,266.44 314.77,273.74 321.95,285.86 329.13,300.23 336.31,309.38 343.49,315.03 350.67,330.13 357.85,357.63 365.03,342.94 372.21,343.12 379.39,363.21 386.57,365.26 393.75,327.16 400.93,307.14 408.11,315.40 415.30,305.99 422.48,303.30 429.66,326.34 436.84,334.15 444.02,313.70 451.20,320.64 458.38,309.58 465.56,307.89 472.74,303.35 479.92,305.55 487.10,309.48 494.28,307.80 501.46,310.65 508.64,298.68 515.82,309.78 523.00,321.42" fill="none" stroke="#50677b" stroke-width="3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<circle cx="523.00" cy="321.42" r="5.5" fill="#50677b" stroke="#fff" stroke-width="1.5"/>
+<polyline points="85,213.00 92.18,210.42 99.36,213.06 106.54,219.45 113.72,231.57 120.90,225.44 128.08,225.66 135.26,231.66 142.44,226.80 149.62,237.62 156.80,234.53 163.98,246.24 171.16,263.87 178.34,258.40 185.52,260.12 192.70,253.81 199.89,256.12 207.07,273.64 214.25,261.96 221.43,266.97 228.61,284.56 235.79,272.04 242.97,290.04 250.15,309.54 257.33,295.33 264.51,303.77 271.69,287.94 278.87,272.56 286.05,284.22 293.23,283.96 300.41,273.05 307.59,264.37 314.77,272.44 321.95,284.59 329.13,297.05 336.31,304.30 343.49,308.60 350.67,322.03 357.85,350.17 365.03,336.73 372.21,337.46 379.39,356.93 386.57,359.76 393.75,320.64 400.93,301.73 408.11,307.18 415.30,299.13 422.48,292.94 429.66,316.07 436.84,321.80 444.02,300.84 451.20,307.91 458.38,297.35 465.56,294.72 472.74,289.63 479.92,290.55 487.10,293.48 494.28,291.32 501.46,294.57 508.64,282.18 515.82,293.39 523.00,306.01" fill="none" stroke="#007565" stroke-width="3" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="523.00" cy="306.01" r="5.5" fill="#007565" stroke="#fff" stroke-width="1.5"/>
+<text x="85.00" y="395.00" font-size="15" font-weight="400" text-anchor="start" fill="#50677b">9 月 21 日起点</text>
+<text x="523.00" y="395.00" font-size="15" font-weight="400" text-anchor="end" fill="#50677b">12 月 23 日</text>
+<line x1="819.00" y1="201.00" x2="819.00" y2="396.00" stroke="#91a6b4" stroke-width="1" stroke-dasharray="none"/>
+<text x="819.00" y="195.00" font-size="14" font-weight="400" text-anchor="middle" fill="#50677b">0</text>
+<text x="583.00" y="230.00" font-size="17" font-weight="700" text-anchor="start" fill="#132c42">秩一 SVD</text>
+<rect x="819.00" y="213.00" width="146.16" height="22.00" rx="4" fill="#007565"/>
+<text x="1043.00" y="230.00" font-size="19" font-weight="700" text-anchor="end" fill="#007565">+2.32</text>
+<text x="583.00" y="281.00" font-size="17" font-weight="700" text-anchor="start" fill="#132c42">三轴 HOSVD</text>
+<rect x="819.00" y="264.00" width="126.00" height="22.00" rx="4" fill="#007565"/>
+<text x="1043.00" y="281.00" font-size="19" font-weight="700" text-anchor="end" fill="#007565">+2.00</text>
+<text x="583.00" y="332.00" font-size="17" font-weight="700" text-anchor="start" fill="#132c42">PCA 岭回归</text>
+<rect x="819.00" y="315.00" width="72.45" height="22.00" rx="4" fill="#007565"/>
+<text x="1043.00" y="332.00" font-size="19" font-weight="700" text-anchor="end" fill="#007565">+1.15</text>
+<text x="583.00" y="383.00" font-size="17" font-weight="700" text-anchor="start" fill="#132c42">全窗口岭回归</text>
+<rect x="782.46" y="366.00" width="36.54" height="22.00" rx="4" fill="#b54b25"/>
+<text x="1043.00" y="383.00" font-size="19" font-weight="700" text-anchor="end" fill="#b54b25">−0.58</text>
+<rect x="34.00" y="424.00" width="1012.00" height="67.00" rx="8" fill="#e7f1f2"/>
+<line x1="53.00" y1="446.00" x2="83.00" y2="446.00" stroke="#007565" stroke-width="3" stroke-dasharray="none"/>
+<text x="93.00" y="451.00" font-size="15" font-weight="700" text-anchor="start" fill="#132c42">SVD 保留 180 只</text>
+<text x="93.00" y="478.00" font-size="21" font-weight="700" text-anchor="start" fill="#007565">−13.99%</text>
+<line x1="309.00" y1="446.00" x2="339.00" y2="446.00" stroke="#50677b" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="349.00" y="451.00" font-size="15" font-weight="700" text-anchor="start" fill="#132c42">全部 225 只 · 虚线</text>
+<text x="349.00" y="478.00" font-size="21" font-weight="700" text-anchor="start" fill="#50677b">−16.30%</text>
+<text x="588.00" y="451.00" font-size="15" font-weight="700" text-anchor="start" fill="#132c42">SVD 净收益差</text>
+<text x="588.00" y="478.00" font-size="21" font-weight="700" text-anchor="start" fill="#007565">+2.32 个百分点</text>
+<text x="830.00" y="451.00" font-size="15" font-weight="700" text-anchor="start" fill="#132c42">SVD 单日跑赢</text>
+<text x="830.00" y="478.00" font-size="21" font-weight="700" text-anchor="start" fill="#132c42">34 / 61 天</text>
+<line x1="35.00" y1="506.00" x2="1045.00" y2="506.00" stroke="#d5e0e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="35.00" y="536.00" font-size="15" font-weight="400" text-anchor="start" fill="#50677b">探索性回放。两组均亏损，差值按未舍入收益计算。单边交易成本为 15 个基点。</text>
+</g></svg>

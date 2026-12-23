@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 622" width="1080" height="622" role="img" aria-labelledby="t d">
+<title id="t">SVD 排名能区分强弱吗？</title><desc id="d">秩一 SVD   /   225 只股票   /   61 个交易日</desc>
+<rect width="100%" height="100%" fill="#fbfcfe"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="35.00" y="36.00" font-size="14" font-weight="700" text-anchor="start" fill="#007565">VCSTOCKRANK    /    A-SHARES</text>
+<text x="1045.00" y="36.00" font-size="14" font-weight="700" text-anchor="end" fill="#50677b">22 SEP – 23 DEC 2026</text>
+<text x="34.00" y="79.00" font-size="32" font-weight="700" text-anchor="start" fill="#132c42">SVD 排名能区分强弱吗？</text>
+<text x="35.00" y="109.00" font-size="17" font-weight="400" text-anchor="start" fill="#50677b">秩一 SVD   /   225 只股票   /   61 个交易日</text>
+<line x1="35.00" y1="133.00" x2="1045.00" y2="133.00" stroke="#d5e0e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="547.00" y1="155.00" x2="547.00" y2="468.00" stroke="#d5e0e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="35.00" y="173.00" font-size="22" font-weight="700" text-anchor="start" fill="#132c42">筛查表现较弱的股票</text>
+<text x="35.00" y="201.00" font-size="16" font-weight="400" text-anchor="start" fill="#50677b">次日平均毛收益 · 基点</text>
+<line x1="420.00" y1="221.00" x2="420.00" y2="432.00" stroke="#98adb9" stroke-width="1" stroke-dasharray="none"/>
+<text x="420.00" y="213.00" font-size="14" font-weight="400" text-anchor="middle" fill="#50677b">0</text>
+<text x="35.00" y="241.00" font-size="17" font-weight="700" text-anchor="start" fill="#132c42">最高分</text>
+<rect x="314.38" y="224.00" width="104.62" height="22.00" rx="4" fill="#007565"/>
+<text x="513.00" y="241.00" font-size="18" font-weight="700" text-anchor="end" fill="#007565">−18.85</text>
+<text x="35.00" y="286.00" font-size="17" font-weight="400" text-anchor="start" fill="#132c42">2</text>
+<rect x="344.46" y="269.00" width="74.54" height="22.00" rx="4" fill="#54958f"/>
+<text x="513.00" y="286.00" font-size="18" font-weight="700" text-anchor="end" fill="#132c42">−13.43</text>
+<text x="35.00" y="331.00" font-size="17" font-weight="400" text-anchor="start" fill="#132c42">3</text>
+<rect x="332.03" y="314.00" width="86.97" height="22.00" rx="4" fill="#54958f"/>
+<text x="513.00" y="331.00" font-size="18" font-weight="700" text-anchor="end" fill="#132c42">−15.67</text>
+<text x="35.00" y="376.00" font-size="17" font-weight="400" text-anchor="start" fill="#132c42">4</text>
+<rect x="228.14" y="359.00" width="190.86" height="22.00" rx="4" fill="#af7965"/>
+<text x="513.00" y="376.00" font-size="18" font-weight="700" text-anchor="end" fill="#132c42">−34.39</text>
+<text x="35.00" y="421.00" font-size="17" font-weight="700" text-anchor="start" fill="#132c42">最低分</text>
+<rect x="149.44" y="404.00" width="269.56" height="22.00" rx="4" fill="#b54b25"/>
+<text x="513.00" y="421.00" font-size="18" font-weight="700" text-anchor="end" fill="#b54b25">−48.57</text>
+<text x="35.00" y="461.00" font-size="15" font-weight="400" text-anchor="start" fill="#50677b">每组 45 只。五组的平均收益均为负。</text>
+<text x="577.00" y="173.00" font-size="22" font-weight="700" text-anchor="start" fill="#132c42">扣费后还剩多少优势？</text>
+<text x="577.00" y="201.00" font-size="16" font-weight="400" text-anchor="start" fill="#50677b">10 只持仓相对等权毛收益的差值 · 百分点</text>
+<line x1="580.00" y1="401.00" x2="1041.00" y2="401.00" stroke="#90a3af" stroke-width="1" stroke-dasharray="none"/>
+<line x1="695.00" y1="254.70" x2="766.00" y2="254.70" stroke="#50677b" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="860.00" y1="324.44" x2="920.00" y2="324.44" stroke="#50677b" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="601.00" y="254.70" width="98.00" height="146.30" rx="4" fill="#397a96"/>
+<text x="650.00" y="244.70" font-size="21" font-weight="700" text-anchor="middle" fill="#397a96">+6.65</text>
+<text x="650.00" y="428.00" font-size="16" font-weight="700" text-anchor="middle" fill="#132c42">扣费前差值</text>
+<rect x="762.00" y="254.70" width="98.00" height="69.74" rx="4" fill="#b54b25"/>
+<text x="811.00" y="244.70" font-size="21" font-weight="700" text-anchor="middle" fill="#b54b25">−3.17</text>
+<text x="811.00" y="428.00" font-size="16" font-weight="700" text-anchor="middle" fill="#132c42">交易费及滑点</text>
+<rect x="924.00" y="324.44" width="98.00" height="76.56" rx="4" fill="#007565"/>
+<text x="973.00" y="314.44" font-size="21" font-weight="700" text-anchor="middle" fill="#007565">+3.48</text>
+<text x="973.00" y="428.00" font-size="16" font-weight="700" text-anchor="middle" fill="#132c42">扣费后差值</text>
+<text x="577.00" y="461.00" font-size="15" font-weight="400" text-anchor="start" fill="#50677b">组合净收益 −12.55%    /    等权毛收益 −16.02%</text>
+<rect x="34.00" y="482.00" width="1012.00" height="73.00" rx="8" fill="#e7f1f2"/>
+<text x="51.00" y="512.00" font-size="15" font-weight="700" text-anchor="start" fill="#50677b">最高分组减最低分组</text>
+<text x="51.00" y="539.00" font-size="21" font-weight="700" text-anchor="start" fill="#007565">+29.72 基点 / 日</text>
+<text x="385.00" y="512.00" font-size="15" font-weight="700" text-anchor="start" fill="#50677b">最高分组跑赢最低分组</text>
+<text x="385.00" y="539.00" font-size="21" font-weight="700" text-anchor="start" fill="#132c42">34 / 61 个交易日</text>
+<text x="744.00" y="512.00" font-size="15" font-weight="700" text-anchor="start" fill="#50677b">平均收益最高的组别</text>
+<text x="744.00" y="539.00" font-size="21" font-weight="700" text-anchor="start" fill="#132c42">第 2 组</text>
+<line x1="35.00" y1="572.00" x2="1045.00" y2="572.00" stroke="#d5e0e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="35.00" y="602.00" font-size="15" font-weight="400" text-anchor="start" fill="#50677b">五组用于检验排名。右图为单独的十股组合，使用持仓排名缓冲。差值按未舍入收益计算。</text>
+</g></svg>
