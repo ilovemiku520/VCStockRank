@@ -57,8 +57,9 @@ def test_feature_scaling_never_changes_forward_labels():
 def test_two_versions_switch_in_both_languages():
     from pathlib import Path
     from streamlit.testing.v1 import AppTest
-    app = AppTest.from_file(str(Path(__file__).parents[1] / 'app.py')).run()
-    app.radio[0].set_value('demo').run()
+    app = AppTest.from_file(str(Path(__file__).parents[1] / 'app.py'), default_timeout=15).run()
+    app.radio(key='navigation').set_value('overview').run()
+    app.radio(key='source_mode').set_value('demo').run()
     app.selectbox(key='research_version').set_value('overnight').run()
     assert not app.exception
     assert '演示数据' in app.warning[0].value

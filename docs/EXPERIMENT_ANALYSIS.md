@@ -1,4 +1,6 @@
-# 真实实验分析 / Real experiment analysis
+# 归档实验 · 2026 年 9 月 / September 2026 archive
+
+[最新数据与图表 / Latest data and charts](../reports/20261223/)
 
 [中文 README](../README.md) · [English README](../README.en.md) · [Algorithms](ALGORITHMS.md)
 

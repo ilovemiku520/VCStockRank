@@ -9,23 +9,38 @@ from ui.i18n import tr
 from ui.pages import overview, stock_pool
 from ui.jobs import research_page
 from ui.comparison import comparison_page
+from ui.latest import latest_page
 
 st.set_page_config(page_title='VCStockRank', page_icon='📈', layout='wide')
 st.markdown('''<style>
-.stApp {background: #f7f9fc;}
-.block-container {padding-top:3rem;}
-[data-testid="stMetric"] {background:white;padding:18px;border:1px solid #e3e8ef;border-radius:12px;}
+.block-container {padding-top:3.4rem; max-width:1520px;}
+[data-testid="stMetric"] {padding:12px 0;border-bottom:2px solid #c5d9dc;}
 [data-testid="stMetricValue"] {font-size:clamp(1.15rem,2.1vw,1.75rem);}
-h1,h2,h3 {letter-spacing:-0.03em;}
+h1,h2,h3 {letter-spacing:-0.027em;}
+.rank-table {overflow-x:auto;}
+.rank-table table {width:100%;font-size:clamp(.78rem,1vw,.98rem);font-variant-numeric:tabular-nums;}
+.rank-table table :is(th,td) {text-align:right;padding:.8rem .22rem;white-space:nowrap;
+    border:none;border-bottom:1px solid #dce7ec;}
+.rank-table table :is(th,td):first-child {text-align:left;}
+.rank-table table th {color:#486175;font-size:.82em;}
+.rank-table td span {display:inline-block;width:.55rem;height:.55rem;border-radius:50%;margin-right:.45rem;}
+.rank-table tbody tr:first-child {font-weight:650;}
+.rank-table tbody tr:last-child {color:#50677b;}
+@media(max-width:1150px) {
+    [data-testid="stHorizontalBlock"]:has(.rank-table) {flex-wrap:wrap;}
+    [data-testid="stHorizontalBlock"]:has(.rank-table)>[data-testid="stColumn"] {min-width:100%;}
+}
 </style>''', unsafe_allow_html=True)
 with st.sidebar:
     st.title('VCStockRank')
     st.selectbox('语言 / Language', ['简体中文', 'English'], key='language')
     st.caption(tr('A 股量价研究工作台', 'A-share quantitative research'))
-    labels = {'overview': tr('研究概览', 'Overview'), 'research': tr('开始研究', 'New experiment'),
-              'stocks': tr('股票池', 'Stock universe'), 'comparison': tr('版本对照', 'Compare versions')}
+    labels = {'latest': tr('最新结果', 'Latest results'), 'overview': tr('研究概览', 'Overview'),
+              'research': tr('开始研究', 'New experiment'), 'stocks': tr('股票池', 'Stock universe'),
+              'comparison': tr('历史周期研究', 'Archived horizons')}
     page = st.radio(tr('导航', 'Navigation'), list(labels), format_func=labels.__getitem__,
                     label_visibility='collapsed', key='navigation')
     st.divider()
     st.caption(tr('研究用途 · 不构成投资建议', 'Research only · Not investment advice'))
-{'overview': overview, 'research': research_page, 'stocks': stock_pool, 'comparison': comparison_page}[page]()
+{'latest': latest_page, 'overview': overview, 'research': research_page,
+ 'stocks': stock_pool, 'comparison': comparison_page}[page]()

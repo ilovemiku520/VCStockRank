@@ -42,8 +42,9 @@ Each row subtracts the second model from the first on matching dates. The interv
 
 Each model folder contains daily returns, rank IC, target positions and simulated trades. Daily returns, portfolio weights, turnover and costs are decimal fractions. The summary, monthly and cumulative return tables use percentage units. [Run checks](checks.json) record numerical replay and held-out label masking checks.
 
-From the repository root, run the following with Python 3.11 or later. The script uses the standard library. It checks the final returns, drawdowns and monthly slices against the daily records and regenerates all three figures.
+From the repository root, run the following with Python 3.11 or later. The first command verifies the report in a temporary directory. The second regenerates the cumulative return CSV and all three figures in place. Both use the standard library. The [dashboard](../../docs/DEMO.md) adds interactive charts and a daily holdings view.
 
 ```bash
-python reports/20261223/render.py
+python -m research.report_check
+python plot_results.py
 ```

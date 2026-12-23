@@ -5,10 +5,10 @@
 # Repository: https://github.com/ilovemiku520/VCStockRank
 [theme]
 base = "light"
-primaryColor = "#2563eb"
-backgroundColor = "#f7f9fc"
-secondaryBackgroundColor = "#eef2f8"
-textColor = "#17243b"
+primaryColor = "#007565"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#eef5f6"
+textColor = "#132c42"
 font = "sans serif"
 
 [server]

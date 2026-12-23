@@ -38,8 +38,9 @@ def test_single_day_has_no_sharpe():
 
 def test_dashboard_navigation_and_stock_search():
     # Keep this test independent of local completed experiments.
-    app = AppTest.from_file(str(Path(__file__).parents[1] / 'app.py')).run()
-    app.radio[0].set_value('demo').run()
+    app = AppTest.from_file(str(Path(__file__).parents[1] / 'app.py'), default_timeout=15).run()
+    app.sidebar.radio[0].set_value('overview').run()
+    app.radio(key='source_mode').set_value('demo').run()
     assert not app.exception
     assert len(app.metric) == 4
     assert '演示数据' in app.warning[0].value
@@ -54,19 +55,22 @@ def test_dashboard_navigation_and_stock_search():
     assert app.date_input[0].label == '数据开始日期'
 
 def test_upload_and_local_empty_states():
-    app = AppTest.from_file(str(Path(__file__).parents[1] / 'app.py')).run()
-    app.radio[0].set_value('upload').run()
+    app = AppTest.from_file(str(Path(__file__).parents[1] / 'app.py'), default_timeout=15).run()
+    app.sidebar.radio[0].set_value('overview').run()
+    app.radio(key='source_mode').set_value('upload').run()
     assert not app.exception
     assert len(app.metric) == 0
-    app.radio[0].set_value('local').run()
+    app.radio(key='source_mode').set_value('local').run()
     assert not app.exception
     assert len(app.info) > 0 or len(app.metric) >= 4
 
 
 def test_language_switch_keeps_navigation_usable():
-    app = AppTest.from_file(str(Path(__file__).parents[1] / 'app.py')).run()
+    app = AppTest.from_file(str(Path(__file__).parents[1] / 'app.py'), default_timeout=15).run()
     app.sidebar.selectbox[0].set_value('English').run()
     assert not app.exception
+    assert app.title[0].value == 'A-share stock ranking'
+    app.sidebar.radio[0].set_value('overview').run()
     assert 'Every experiment' in app.title[0].value
     app.sidebar.radio[0].set_value('stocks').run()
     assert app.text_input[0].label == 'Search ticker or name'
