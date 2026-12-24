@@ -104,17 +104,4 @@ python -m research.report_check
 
 **All rights reserved. Prior written permission is required to use, run, copy, modify or distribute the project's protected original material, including personal, educational, research, non-commercial and commercial use, and AI use where permission is required by law.**
 
-完整条款见 [LICENSE](LICENSE)。第三方内容仍适用其各自许可；此前已授予的许可、法定权利及 GitHub 平台条款项下权利不受影响。本文中的安装、运行及开发说明仅为技术说明，不构成使用授权。
-
-See [LICENSE](LICENSE) for the full terms. Third-party licenses, previously granted permissions, statutory rights and rights under GitHub's Terms of Service remain unaffected. Setup, usage and development instructions are technical documentation, not permission to use the material.
-
-书面授权 / Permission requests: [ilovemiku520@outlook.com](mailto:ilovemiku520@outlook.com)
-
-关注初音未来谢谢喵，ilovemiku520  
-Please follow Hatsune Miku, thank you, meow. ilovemiku520
-<!-- END RIGHTS NOTICE -->
-
-</details>
-
-<p align="center">关注初音未来谢谢喵，ilovemiku520<br><sub>Please follow Hatsune Miku, thank you, meow. ilovemiku520</sub></p>
-<p align="center"><a href="https://github.com/ilovemiku520/VCStockRank/issues">反馈问题</a> · <a href="https://github.com/ilovemiku520">@ilovemiku520</a></p>
+完整条款见 [LICENSE](LICENSE)。
