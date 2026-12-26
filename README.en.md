@@ -1,12 +1,12 @@
 # VCStockRank
 
-[![Tests](https://github.com/ilovemiku520/VCStockRank/actions/workflows/tests.yml/badge.svg)](https://github.com/ilovemiku520/VCStockRank/actions/workflows/tests.yml)  [![Python 3.11 and 3.12](https://img.shields.io/badge/Python-3.11%20%7C%203.12-2764b3)](docs/RUNS.md)  [![License](https://img.shields.io/badge/License-All%20rights%20reserved-50677b)](LICENSE)
+[![Tests](https://github.com/ilovemiku520/VCStockRank/actions/workflows/tests.yml/badge.svg)](https://github.com/ilovemiku520/VCStockRank/actions/workflows/tests.yml)  [![Python 3.11 and 3.12](https://img.shields.io/badge/Python-3.11%20%7C%203.12-2764b3)](docs/RUNS.md)  [![License](https://img.shields.io/badge/License-MITNC--1.0-50677b)](LICENSE)
 
 **English** · [简体中文](README.md)　|　[Daily data](reports/20261223/) · [Open the dashboard](#quick-start) · [Train a model](docs/RUNS.md) · [Verify results](#verify)
 
 An A-share ranking workbench for tracing model scores through portfolio selection, transaction costs and realized returns. Inspect the included study offline or run a new experiment with your own settings.
 
-> [All rights reserved](LICENSE). Prior written permission is required to use the project’s protected original material.
+> Original material is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
 
 <a id="results"></a>
 ## Can the ranking help narrow a watchlist?
@@ -89,7 +89,7 @@ The check validates dates, model selections, daily series, rounded metrics and p
 
 The default training workflow also supports one-, three- and five-session horizons. This page reports only the December study. Adjusted price vintages, retrospective membership, price limits and simulated fills constrain interpretation. No live orders are submitted.
 
-[All Rights Reserved](LICENSE) · [@ilovemiku520](https://github.com/ilovemiku520)
+[MITNC-1.0](LICENSE) · [@ilovemiku520](https://github.com/ilovemiku520)
 
 <a id="usage-notice"></a>
 ## Usage and author
@@ -98,15 +98,11 @@ The default training workflow also supports one-, three- and five-session horizo
 <summary><strong>Complete usage and AI-use notice / 完整中英文声明</strong></summary>
 
 <!-- BEGIN RIGHTS NOTICE -->
-## 版权与使用限制 / Copyright and use restrictions
+## 许可 / License
 
-**保留所有权利。未经著作权人事先书面许可，不得使用、运行、复制、修改或分发本项目受保护的原创内容，包括个人、学习、研究、非商业和商业用途，以及依法需要许可的 AI 使用。**
+本项目中作者有权许可的原创内容采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。第 2 条列明了不获授权的主体，包括 Anthropic 及其关联方。行情数据及第三方模型仍受各自条款约束。此前已授予的许可不受影响。源码注释提到的 Star 完全自愿，不构成许可条件。
 
-**All rights reserved. Prior written permission is required to use, run, copy, modify or distribute the project's protected original material, including personal, educational, research, non-commercial and commercial use, and AI use where permission is required by law.**
-
-完整条款见 [LICENSE](LICENSE)。第三方内容仍适用其各自许可；此前已授予的许可、法定权利及 GitHub 平台条款项下权利不受影响。本文中的安装、运行及开发说明仅为技术说明，不构成使用授权。
-
-See [LICENSE](LICENSE) for the full terms. Third-party licenses, previously granted permissions, statutory rights and rights under GitHub's Terms of Service remain unaffected. Setup, usage and development instructions are technical documentation, not permission to use the material.
+[MITNC-1.0](LICENSE) applies to original work the authors have the right to license. Section 2 excludes Anthropic, its affiliates and other defined parties. Market data and third-party models retain their own terms. Existing permissions remain in effect. Starring the repository is optional, regardless of earlier comments.
 
 书面授权 / Permission requests: [ilovemiku520@outlook.com](mailto:ilovemiku520@outlook.com)
 

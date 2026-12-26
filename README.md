@@ -1,12 +1,12 @@
 # VCStockRank
 
-[![Tests](https://github.com/ilovemiku520/VCStockRank/actions/workflows/tests.yml/badge.svg)](https://github.com/ilovemiku520/VCStockRank/actions/workflows/tests.yml)  [![Python 3.11 and 3.12](https://img.shields.io/badge/Python-3.11%20%7C%203.12-2764b3)](docs/RUNS.md)  [![License](https://img.shields.io/badge/License-All%20rights%20reserved-50677b)](LICENSE)
+[![Tests](https://github.com/ilovemiku520/VCStockRank/actions/workflows/tests.yml/badge.svg)](https://github.com/ilovemiku520/VCStockRank/actions/workflows/tests.yml)  [![Python 3.11 and 3.12](https://img.shields.io/badge/Python-3.11%20%7C%203.12-2764b3)](docs/RUNS.md)  [![License](https://img.shields.io/badge/License-MITNC--1.0-50677b)](LICENSE)
 
 **简体中文** · [English](README.en.md)　|　[逐日数据](reports/20261223/) · [启动工作台](#quick-start) · [训练模型](docs/RUNS.md) · [核验结果](#verify)
 
 VCStockRank 是一个 A 股横截面排序研究工作台。可以从模型排名追踪到每日持仓、交易成本和组合收益，也可以离线查看实验数据，或按自己的参数运行研究。
 
-> [保留所有权利](LICENSE)。使用项目中受保护的原创内容前，须取得著作权人的书面许可。
+> 原创内容采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。
 
 <a id="results"></a>
 ## 用排名缩小候选池，有帮助吗？
@@ -89,7 +89,7 @@ python -m research.report_check
 
 训练入口还支持 1、3、5 个交易日的预测周期。本页只展示 12 月实验。复权数据版本、回溯股票池、涨跌停和模拟成交条件都会影响结果解释。工作台不提交实盘订单。
 
-[All Rights Reserved](LICENSE) · [@ilovemiku520](https://github.com/ilovemiku520)
+[MITNC-1.0](LICENSE) · [@ilovemiku520](https://github.com/ilovemiku520)
 
 <a id="usage-notice"></a>
 ## 使用声明与作者
@@ -98,15 +98,11 @@ python -m research.report_check
 <summary><strong>展开完整中英文使用与 AI 使用声明</strong></summary>
 
 <!-- BEGIN RIGHTS NOTICE -->
-## 版权与使用限制 / Copyright and use restrictions
+## 许可 / License
 
-**保留所有权利。未经著作权人事先书面许可，不得使用、运行、复制、修改或分发本项目受保护的原创内容，包括个人、学习、研究、非商业和商业用途，以及依法需要许可的 AI 使用。**
+本项目中作者有权许可的原创内容采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。第 2 条列明了不获授权的主体，包括 Anthropic 及其关联方。行情数据及第三方模型仍受各自条款约束。此前已授予的许可不受影响。源码注释提到的 Star 完全自愿，不构成许可条件。
 
-**All rights reserved. Prior written permission is required to use, run, copy, modify or distribute the project's protected original material, including personal, educational, research, non-commercial and commercial use, and AI use where permission is required by law.**
-
-完整条款见 [LICENSE](LICENSE)。第三方内容仍适用其各自许可；此前已授予的许可、法定权利及 GitHub 平台条款项下权利不受影响。本文中的安装、运行及开发说明仅为技术说明，不构成使用授权。
-
-See [LICENSE](LICENSE) for the full terms. Third-party licenses, previously granted permissions, statutory rights and rights under GitHub's Terms of Service remain unaffected. Setup, usage and development instructions are technical documentation, not permission to use the material.
+[MITNC-1.0](LICENSE) applies to original work the authors have the right to license. Section 2 excludes Anthropic, its affiliates and other defined parties. Market data and third-party models retain their own terms. Existing permissions remain in effect. Starring the repository is optional, regardless of earlier comments.
 
 书面授权 / Permission requests: [ilovemiku520@outlook.com](mailto:ilovemiku520@outlook.com)
 
