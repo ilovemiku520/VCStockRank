@@ -88,6 +88,11 @@ class Trainer:
             val_metrics = {}
             if self.val_loader:
                 val_metrics = self._validate()
+                if not np.isfinite(val_metrics['loss']):
+                    raise RuntimeError(
+                        'Non-finite validation loss at epoch '
+                        f'{epoch + 1}; cannot select a checkpoint.'
+                    )
 
             current_lr = self.optimizer.param_groups[0]['lr']
             self.scheduler.step(val_metrics.get('loss', train_metrics['loss']))
@@ -308,6 +313,9 @@ class RollingWindowTrainer(Trainer):
             self.optimizer = optim.Adam(self.model.parameters(), lr=self.config.LEARNING_RATE, weight_decay=self.config.WEIGHT_DECAY)
             self.scheduler = ReduceLROnPlateau(self.optimizer, mode='min', factor=0.5, patience=10)
 
+            # Warm-start weights, but compare losses only within this window.
+            self.best_val_loss = float('inf')
+            self.patience_counter = 0
             self.model = self.train()
 
             if test_data:
